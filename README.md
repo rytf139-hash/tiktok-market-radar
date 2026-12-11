@@ -2,8 +2,7 @@
 
 เว็บวิเคราะห์ตลาด TikTok Shop ประเทศไทยแบบส่วนตัว เปิดฟรีบน GitHub Pages
 
-## ดูเว็บ
-เปิดลิงก์ GitHub Pages ของ repo นี้
+**เว็บจริง:** https://rytf139-hash.github.io/tiktok-market-radar/
 
 ## ข้อมูลมาจากไหน
 
@@ -31,8 +30,8 @@ python3 collector/collect.py
 ไม่ต้องติดตั้งอะไร ใช้แค่ Python 3 (standard library)
 
 ## อัปเดตอัตโนมัติ
-- `deploy.yml` — ทุกครั้งที่ push เข้า main จะรัน collector แล้ว deploy ขึ้น Pages
-- `daily.yml` — รันทุกวัน 08:00 เวลาไทย แล้ว commit ข้อมูลใหม่ (ทำให้ deploy รอบใหม่ทำงาน)
+- `deploy.yml` - ทุกครั้งที่ push เข้า main จะรัน collector แล้ว deploy ขึ้น Pages
+- `daily.yml` - รันทุกวัน 08:00 เวลาไทย แล้ว commit ข้อมูลใหม่ (ทำให้ deploy รอบใหม่ทำงาน)
 
 ## ข้อจำกัด
 - ไม่ scrape ข้อมูลส่วนตัวหลังบ้าน TikTok
