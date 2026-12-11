@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Shop Market Radar TH</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<style>
+:root{--bg:#0b0d12;--card:#151922;--card2:#1b2130;--line:#252c3b;--txt:#e8ecf4;--dim:#94a0b8;--accent:#25f4ee;--pink:#fe2c55;--good:#3ddc97;--warn:#ffb020}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(1100px 600px at 10% -10%,#16233a 0%,#0b0d12 55%),#0b0d12;color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",Sarabun,"Noto Sans Thai",sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1080px;margin:0 auto;padding:18px 14px 60px}
+header{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:6px}
+h1{font-size:20px;margin:0}
+h1 span{background:linear-gradient(90deg,var(--accent),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.meta{color:var(--dim);font-size:12px}
+.badge{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;border:1px solid var(--line);color:var(--dim)}
+.badge.sample{color:var(--warn);border-color:#4a3a12;background:#241b07}
+.badge.real{color:var(--good);border-color:#123a2b;background:#08211a}
+.banner{background:#1a1205;border:1px solid #4a3a12;color:#ffd591;font-size:12.5px;padding:10px 12px;border-radius:12px;margin:12px 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px;margin:14px 0}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.kpi b{display:block;font-size:20px;margin-top:2px}
+.kpi small{color:var(--dim);font-size:11.5px}
+.grid2{display:grid;grid-template-columns:1.2fr 1fr;gap:12px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:12px}
+.panel h2{font-size:14px;margin:0 0 10px;color:var(--dim);font-weight:600;letter-spacing:.2px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 14px}
+select,input[type=search],input[type=number]{background:var(--card2);color:var(--txt);border:1px solid var(--line);border-radius:10px;padding:9px 11px;font-size:13px;font-family:inherit}
+input[type=search]{flex:1;min-width:150px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:7px}
+.card .top{display:flex;justify-content:space-between;gap:8px;align-items:flex-start}
+.card .name{font-size:14px;font-weight:600}
+.card .cat{font-size:11px;color:var(--dim)}
+.score{font-size:18px;font-weight:700;color:var(--accent);white-space:nowrap}
+.score small{display:block;font-size:9.5px;color:var(--dim);font-weight:400;text-align:right}
+.rows{display:flex;justify-content:space-between;font-size:12px;color:var(--dim);border-top:1px dashed #222a38;padding-top:6px}
+.rows b{color:var(--txt);font-weight:600}
+.bar{height:6px;border-radius:99px;background:#1f2734;overflow:hidden}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--pink))}
+.prob{font-size:11.5px;color:var(--dim)}
+.trend{display:flex;justify-content:space-between;font-size:12.5px;padding:7px 0;border-bottom:1px solid #1c2330}
+.trend:last-child{border:0}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #1c2330}
+th{color:var(--dim);font-weight:600;font-size:11.5px}
+.right{text-align:right}
+.src{font-size:11.5px;color:var(--dim);padding:3px 0}
+footer{color:#5f6b82;font-size:11px;margin-top:20px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div>
+    <h1>TikTok Shop <span>Market Radar</span> TH</h1>
+    <div class="meta" id="meta">กำลังโหลด...</div>
+  </div>
+  <div><span class="badge" id="upd">-</span></div>
+</header>
+
+<div class="banner" id="banner"></div>
+
+<div class="kpis" id="kpis"></div>
+
+<div class="filters">
+  <input type="search" id="q" placeholder="ค้นหาสินค้า...">
+  <select id="cat"><option value="">ทุกหมวด</option></select>
+  <input type="number" id="minScore" placeholder="คะแนนขั้นต่ำ" style="width:130px">
+  <select id="sort">
+    <option value="score">เรียงตามคะแนนโอกาส</option>
+    <option value="units">เรียงตามยอดขาย</option>
+    <option value="growth">เรียงตามการเติบโต</option>
+    <option value="price">เรียงตามราคา</option>
+  </select>
+</div>
+
+<div class="grid2">
+  <div class="panel">
+    <h2>สินค้าที่น่าสนใจ</h2>
+    <div class="cards" id="cards"></div>
+  </div>
+  <div>
+    <div class="panel">
+      <h2>ความน่าจะเป็นการเติบโต 30 วัน (ท็อป 6)</h2>
+      <canvas id="probChart" height="200"></canvas>
+    </div>
+    <div class="panel">
+      <h2>ยอดขายตามหมวด</h2>
+      <canvas id="catChart" height="200"></canvas>
+    </div>
+  </div>
+</div>
+
+<div class="grid2">
+  <div class="panel">
+    <h2>ใครขายอะไร - ร้านและคู่แข่ง</h2>
+    <table id="sellerTable">
+      <thead><tr><th>สินค้า</th><th class="right">ร้านที่ขาย</th><th class="right">คู่แข่ง</th><th class="right">คลิปรีวิว</th></tr></thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  <div class="panel">
+    <h2>เทรนด์ค้นหาในไทยตอนนี้ (Google Trends)</h2>
+    <div id="trends"></div>
+  </div>
+</div>
+
+<div class="panel">
+  <h2>แหล่งข้อมูลรอบล่าสุด</h2>
+  <div id="sources"></div>
+</div>
+
+<footer>ข้อมูลเพื่อการวิเคราะห์ส่วนตัว - อัปเดตอัตโนมัติด้วย collector - ไม่ใช่คำแนะนำการลงทุน</footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+const D = window.RADAR_DATA || {products:[],categories:[],trends:[],sources:[],warnings:[]};
+const fmt = n => new Intl.NumberFormat('th-TH').format(n);
+const baht = n => '฿' + fmt(Math.round(n));
+document.getElementById('meta').textContent = 'ตลาด: ' + (D.market||'-') + ' - สินค้า ' + D.products.length + ' รายการ';
+document.getElementById('upd').textContent = 'อัปเดต ' + (D.updated_at||'-');
+
+const samples = D.products.filter(p=>p.is_sample).length;
+document.getElementById('banner').innerHTML =
+  (samples ? '⚠️ ' + samples + ' จาก ' + D.products.length + ' รายการเป็น<b>ข้อมูลตัวอย่าง</b> (ติดป้ายไว้ในแต่ละการ์ด) - ยอดขายจริงต้องรอ adapter จากแหล่งจริง<br>' : '') +
+  '<span style="color:#c9b07a">' + (D.disclaimer||'') + '</span>';
+
+const totalRev = D.products.reduce((s,p)=>s+(p.revenue_30d_thb||0),0);
+const totalUnits = D.products.reduce((s,p)=>s+(p.units_sold_30d||0),0);
+const topProd = D.products[0] || {name:'-', score:0};
+document.getElementById('kpis').innerHTML = [
+  ['สินค้าที่ติดตาม', D.products.length + ' รายการ'],
+  ['ยอดขายรวม (30 วัน, ประมาณ)', fmt(totalUnits) + ' ชิ้น'],
+  ['มูลค่ารวม (ประมาณ)', baht(totalRev)],
+  ['คะแนนโอกาสสูงสุด', topProd.score + ' / 100']
+].map(([k,v])=>'<div class="kpi"><small>'+k+'</small><b>'+v+'</b></div>').join('');
+
+const catSel = document.getElementById('cat');
+[...new Set(D.products.map(p=>p.category))].forEach(c=>{
+  const o=document.createElement('option'); o.value=c; o.textContent=c; catSel.appendChild(o);
+});
+
+function render(){
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const cat = catSel.value;
+  const min = parseFloat(document.getElementById('minScore').value) || 0;
+  const sort = document.getElementById('sort').value;
+  let list = D.products.filter(p =>
+    (!q || p.name.toLowerCase().includes(q)) && (!cat || p.category===cat) && (p.score||0) >= min);
+  const key = {score:'score',units:'units_sold_30d',growth:'growth_30d',price:'price_thb'}[sort];
+  list.sort((a,b)=> b[key]-a[key]);
+
+  document.getElementById('cards').innerHTML = list.map(p=>
+    '<div class="card">' +
+      '<div class="top"><div><div class="name">' + p.name + '</div>' +
+      '<div class="cat">' + p.category + ' - ' + baht(p.price_thb) + '</div></div>' +
+      '<div class="score">' + p.score + '<small>คะแนนโอกาส</small></div></div>' +
+      '<div class="bar"><i style="width:' + p.score + '%"></i></div>' +
+      '<div class="rows"><span>ยอดขาย 30 วัน<br><b>' + fmt(p.units_sold_30d) + ' ชิ้น</b></span>' +
+        '<span class="right">เติบโต<br><b>' + (p.growth_30d*100).toFixed(0) + '%</b></span>' +
+        '<span class="right">คู่แข่ง<br><b>' + p.sellers_count + ' ร้าน</b></span></div>' +
+      '<div class="prob">โอกาสโตต่อใน 30 วัน: <b style="color:var(--accent)">' + p.prob_growth_30d + '%</b>' +
+        (p.is_sample ? '<span class="badge sample" style="float:right">ตัวอย่าง</span>'
+                     : '<span class="badge real" style="float:right">ข้อมูลจริง</span>') + '</div>' +
+    '</div>').join('') || '<div class="meta">ไม่พบสินค้าที่ตรงกับตัวกรอง</div>';
+
+  document.querySelector('#sellerTable tbody').innerHTML = list.slice(0,12).map(p=>
+    '<tr><td>' + p.name + '</td><td class="right">' + p.sellers_count + '</td>' +
+    '<td class="right" style="color:' + (p.competition==='ต่ำ'?'var(--good)':p.competition==='กลาง'?'var(--warn)':'var(--pink)') + '">' + p.competition + '</td>' +
+    '<td class="right">' + p.clips_count + '</td></tr>').join('');
+}
+
+['q','cat','minScore','sort'].forEach(id=>document.getElementById(id).addEventListener('input',render));
+render();
+
+document.getElementById('trends').innerHTML = (D.trends||[]).slice(0,12).map(t=>
+  '<div class="trend"><span>' + t.keyword + '</span><span style="color:var(--dim)">' +
+  (t.traffic_label || fmt(t.approx_traffic)) + '</span></div>'
+).join('') || '<div class="meta">ไม่มีข้อมูลเทรนด์รอบนี้</div>';
+
+document.getElementById('sources').innerHTML = (D.sources||[]).map(s=>
+  '<div class="src">' + (s.ok ? '🟢' : '🔴') + ' ' + s.name + ' - ' +
+  (s.ok ? (s.count + ' รายการ') : (s.error || 'ล้มเหลว')) + '</div>'
+).join('') || '<div class="meta">-</div>';
+
+const top6 = D.products.slice(0,6);
+new Chart(document.getElementById('probChart'), {
+  type:'bar',
+  data:{labels: top6.map(p=>p.name.length>18?p.name.slice(0,18)+'...':p.name),
+    datasets:[{data: top6.map(p=>p.prob_growth_30d), backgroundColor:'rgba(37,244,238,.55)', borderRadius:6}]},
+  options:{indexAxis:'y', plugins:{legend:{display:false}},
+    scales:{x:{suggestedMax:100,grid:{color:'#1e2532'},ticks:{color:'#94a0b8',callback:v=>v+'%'}},
+            y:{grid:{display:false},ticks:{color:'#94a0b8',font:{size:10}}}}}
+});
+new Chart(document.getElementById('catChart'), {
+  type:'doughnut',
+  data:{labels: D.categories.map(c=>c.category),
+    datasets:[{data: D.categories.map(c=>c.revenue),
+      backgroundColor:['#25f4ee','#fe2c55','#8b5cf6','#ffb020','#3ddc97','#5b8def','#f472b6']}]},
+  options:{plugins:{legend:{position:'bottom',labels:{color:'#94a0b8',boxWidth:10,font:{size:11}}}},
+    tooltip:{callbacks:{label:c=>' '+baht(c.raw)}}}
+});
+</script>
+</body>
+</html>
