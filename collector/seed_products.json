@@ -1,0 +1,29 @@
+{
+  "note": "ข้อมูลตัวอย่างสำหรับสาธิต (is_sample = true) ไม่ใช่ข้อมูลจริงจาก TikTok Shop",
+  "products": [
+    {"id":"p01","name":"เซรั่มวิตามินซี 30ml หน้าใส","category":"ความงาม","price_thb":289,"units_sold_30d":42000,"growth_30d":0.34,"sellers_count":3,"clips_count":4},
+    {"id":"p02","name":"ลิปทินต์เนื้อแมตต์ 3 แท่ง","category":"ความงาม","price_thb":159,"units_sold_30d":88000,"growth_30d":0.21,"sellers_count":11,"clips_count":6},
+    {"id":"p03","name":"กันแดดหน้า SPF50+ กันน้ำ","category":"ความงาม","price_thb":349,"units_sold_30d":31000,"growth_30d":0.12,"sellers_count":9,"clips_count":3},
+    {"id":"p04","name":"แชมพูสมุนไพรแก้ผมร่วง","category":"ความงาม","price_thb":219,"units_sold_30d":27000,"growth_30d":0.28,"sellers_count":7,"clips_count":2},
+    {"id":"p05","name":"น้ำหอมกลิ่นมินิมอล 30ml","category":"ความงาม","price_thb":199,"units_sold_30d":51000,"growth_30d":0.41,"sellers_count":14,"clips_count":5},
+    {"id":"p06","name":"หูฟังบลูทูธ TWS ตัดเสียงรบกวน","category":"อิเล็กทรอนิกส์","price_thb":599,"units_sold_30d":36000,"growth_30d":0.57,"sellers_count":6,"clips_count":7},
+    {"id":"p07","name":"โคมไฟตั้งโต๊ะชาร์จไร้สาย","category":"อิเล็กทรอนิกส์","price_thb":459,"units_sold_30d":9400,"growth_30d":0.72,"sellers_count":2,"clips_count":2},
+    {"id":"p08","name":"พาวเวอร์แบงก์ 20000mAh 22.5W","category":"อิเล็กทรอนิกส์","price_thb":499,"units_sold_30d":22000,"growth_30d":0.18,"sellers_count":8,"clips_count":3},
+    {"id":"p09","name":"กล้องติดรถยนต์หน้ากว้าง","category":"อิเล็กทรอนิกส์","price_thb":1290,"units_sold_30d":6100,"growth_30d":0.09,"sellers_count":4,"clips_count":1},
+    {"id":"p10","name":"พัดลมพกพาไร้สาย พับได้","category":"อิเล็กทรอนิกส์","price_thb":259,"units_sold_30d":48000,"growth_30d":0.63,"sellers_count":12,"clips_count":4},
+    {"id":"p11","name":"เสื้อยืดโอเวอร์ไซส์ผ้าฝ้ายหนา","category":"แฟชั่น","price_thb":259,"units_sold_30d":39000,"growth_30d":0.15,"sellers_count":18,"clips_count":5},
+    {"id":"p12","name":"กางเกงขาบานผ้าลินิน","category":"แฟชั่น","price_thb":399,"units_sold_30d":17000,"growth_30d":0.44,"sellers_count":5,"clips_count":3},
+    {"id":"p13","name":"กระเป๋าสะพายผ้าแคนวาส","category":"แฟชั่น","price_thb":329,"units_sold_30d":12000,"growth_30d":0.31,"sellers_count":7,"clips_count":2},
+    {"id":"p14","name":"รองเท้าผ้าใบผู้หญิงทรง Chunky","category":"แฟชั่น","price_thb":690,"units_sold_30d":8600,"growth_30d":0.52,"sellers_count":3,"clips_count":4},
+    {"id":"p15","name":"ปลอกคอสุนัขลายการ์ตูน","category":"สัตว์เลี้ยง","price_thb":129,"units_sold_30d":26000,"growth_30d":0.38,"sellers_count":7,"clips_count":3},
+    {"id":"p16","name":"อาหารแมวเปียกสูตรควบคุมน้ำหนัก","category":"สัตว์เลี้ยง","price_thb":369,"units_sold_30d":19000,"growth_30d":0.24,"sellers_count":5,"clips_count":1},
+    {"id":"p17","name":"เครื่องทำความสะอาดตู้ปลาอัตโนมัติ","category":"สัตว์เลี้ยง","price_thb":890,"units_sold_30d":3200,"growth_30d":0.61,"sellers_count":1,"clips_count":1},
+    {"id":"p18","name":"กล่องเก็บของพับได้ 3 ชั้น","category":"บ้านและครัว","price_thb":249,"units_sold_30d":33000,"growth_30d":0.19,"sellers_count":10,"clips_count":2},
+    {"id":"p19","name":"กระทะเหล็กหล่อไม่ติด 28cm","category":"บ้านและครัว","price_thb":459,"units_sold_30d":21000,"growth_30d":0.47,"sellers_count":4,"clips_count":5},
+    {"id":"p20","name":"เครื่องดูดฝุ่นไร้สายมือถือ 15000Pa","category":"บ้านและครัว","price_thb":1190,"units_sold_30d":7800,"growth_30d":0.33,"sellers_count":3,"clips_count":6},
+    {"id":"p21","name":"กาแฟพร้อมดื่มสกัดเย็น 6 ขวด","category":"อาหารและเครื่องดื่ม","price_thb":259,"units_sold_30d":54000,"growth_30d":0.26,"sellers_count":9,"clips_count":4},
+    {"id":"p22","name":"เวย์โปรตีนรสชานม 1 ปอนด์","category":"อาหารและเครื่องดื่ม","price_thb":790,"units_sold_30d":11000,"growth_30d":0.58,"sellers_count":2,"clips_count":3},
+    {"id":"p23","name":"หมากฝรั่งไซลิทอลเพื่อฟันขาว","category":"อาหารและเครื่องดื่ม","price_thb":179,"units_sold_30d":29000,"growth_30d":0.14,"sellers_count":13,"clips_count":2},
+    {"id":"p24","name":"ปากกาติ๊งแท็กนาโน 5 สี","category":"อื่นๆ","price_thb":99,"units_sold_30d":15000,"growth_30d":0.07,"sellers_count":16,"clips_count":1}
+  ]
+}
