@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14 22:12 น.",
-  "updated_iso": "2026-12-14T22:12:50.399806+07:00",
+  "updated_at": "2026-12-16 02:58 น.",
+  "updated_iso": "2026-12-16T02:58:20.029300+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "โควิด 19",
+      "keyword": "real zaragoza vs barcelona",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "man city vs bradford city",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "เรอัลเบติส",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "มาลาก้า",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "อัลอะฮ์ลีอัสซะอูดี พบ อัล อิตติฟาค",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "météo demain",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "ซาโมรา ซีเอฟ พบ เรอัล เบติส",
+      "approx_traffic": 1000,
+      "traffic_label": "1000+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เบซิคตัส",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "โบโลญญ่า",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "หวยลาว14/12/69",
-      "approx_traffic": 5000,
-      "traffic_label": "5000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "เนเงิน",
+      "keyword": "dune",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ฝนดาวตกวันนี้",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
+      "keyword": "marvel avengers doomsday",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "คุณหญิง",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "เปอร์ซิบ บันดุง",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ความหนาว เย็น",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "แรงเงา 2026 ย้อนหลังทุกตอน",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "realme 17 ultra",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     }
   ],
