@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17 13:50 น.",
-  "updated_iso": "2026-12-17T13:50:40.220509+07:00",
+  "updated_at": "2026-12-18 13:09 น.",
+  "updated_iso": "2026-12-18T13:09:34.309410+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "avenger doomsday",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "dune",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ภาษี",
+      "keyword": "เนวิน ชิดชอบ",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "christmas",
+      "keyword": "คณะ กรรมการ จริยธรรม",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ฟุตบอลลิเวอร์พูล",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ดูมเดย์",
+      "keyword": "พีเค",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "หวยออมสิน",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "งวดที่แล้วหวยออกอะไร",
+      "keyword": "harry potter",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "timberwolves vs lakers",
+      "keyword": "chargers vs 49ers",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "รักษ์วนีย์ คำสิงห์",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "กรมขนส่งทางบก",
+      "keyword": "อีเอฟแอลคัพ",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "การเมือง",
       "approx_traffic": 200,
       "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "infinix note 70 pro",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ราศี",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     }
   ],
