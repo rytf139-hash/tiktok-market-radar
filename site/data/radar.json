@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-18 13:09 น.",
-  "updated_iso": "2026-12-18T13:09:34.309410+07:00",
+  "updated_at": "2026-12-19 12:53 น.",
+  "updated_iso": "2026-12-19T12:53:38.456275+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "เนวิน ชิดชอบ",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "คณะ กรรมการ จริยธรรม",
+      "keyword": "timberwolves vs lakers",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "พีเค",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "harry potter",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "chargers vs 49ers",
+      "keyword": "raptors vs warriors",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "รักษ์วนีย์ คำสิงห์",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "อีเอฟแอลคัพ",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "การเมือง",
+      "keyword": "ทิมเบอร์วุลฟส์ พบ เลเกอส์",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "infinix note 70 pro",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
+      "keyword": "asiana airlines",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ราศี",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
+      "keyword": "กงเต๊ก",
+      "approx_traffic": 2000,
+      "traffic_label": "2000+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ดูบาสสด",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "bayern munich vs sv werder bremen standings",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "อุตุนิยมวิทยา",
+      "approx_traffic": 2000,
+      "traffic_label": "2000+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ทหาร",
+      "approx_traffic": 1000,
+      "traffic_label": "1000+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "погода",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     }
   ],
