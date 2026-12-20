@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19 12:53 น.",
-  "updated_iso": "2026-12-19T12:53:38.456275+07:00",
+  "updated_at": "2026-12-20 12:51 น.",
+  "updated_iso": "2026-12-20T12:51:25.012972+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,61 +441,61 @@
   ],
   "trends": [
     {
-      "keyword": "timberwolves vs lakers",
+      "keyword": "ทองคำ",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "nuggets vs lakers",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "raptors vs warriors",
+      "keyword": "นักเก็ตส์ พบ เลเกอส์",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "wetter",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "nfl",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "météo",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ทิมเบอร์วุลฟส์ พบ เลเกอส์",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "天气",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "asiana airlines",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "กฎหมายสิทธิบัตรทอง",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "กงเต๊ก",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
+      "keyword": "날씨",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ดูบาสสด",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "bayern munich vs sv werder bremen standings",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "อุตุนิยมวิทยา",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ทหาร",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "погода",
+      "keyword": "บุนเดสลีกา",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
