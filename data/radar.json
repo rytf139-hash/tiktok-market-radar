@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20 12:51 น.",
-  "updated_iso": "2026-12-20T12:51:25.012972+07:00",
+  "updated_at": "2026-12-21 13:47 น.",
+  "updated_iso": "2026-12-21T13:47:32.842227+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "ทองคำ",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
+      "keyword": "ไทยช่วยไทยพลัส",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "nuggets vs lakers",
+      "keyword": "apple",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "นักเก็ตส์ พบ เลเกอส์",
+      "keyword": "ปอนด์ ปภังกร",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "เอ ล นี้ โญ",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "wetter",
+      "keyword": "ศาลอาญาคดีทุจริตและประพฤติมิชอบ",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "nfl",
+      "keyword": "lance henriksen",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ราคาทองวันนี้ล่าสุด",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "météo",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
+      "keyword": "ท็อปนรากรคือใคร",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "天气",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "กฎหมายสิทธิบัตรทอง",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "날씨",
+      "keyword": "เอลนีโญ",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "บุนเดสลีกา",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
+      "keyword": "ต่ายอรทัย",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     }
   ],
