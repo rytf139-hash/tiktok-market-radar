@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-21 13:47 น.",
-  "updated_iso": "2026-12-21T13:47:32.842227+07:00",
+  "updated_at": "2026-12-22 14:16 น.",
+  "updated_iso": "2026-12-22T14:16:04.691324+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "ไทยช่วยไทยพลัส",
+      "keyword": "ณเดชน์ คูกิมิยะ",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "bitcoin",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "apple",
+      "keyword": "paris hilton",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ปอนด์ ปภังกร",
+      "keyword": "lakers vs pacers",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "100 เดียวเที่ยวทั่วไทย",
+      "approx_traffic": 1000,
+      "traffic_label": "1000+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "chiefs vs patriots",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "onet",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เอ ล นี้ โญ",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ศาลอาญาคดีทุจริตและประพฤติมิชอบ",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "lance henriksen",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ราคาทองวันนี้ล่าสุด",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ท็อปนรากรคือใคร",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "เอลนีโญ",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ต่ายอรทัย",
+      "keyword": "บอลพรีเมียร์ลีก",
       "approx_traffic": 100,
       "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "วันเหมายัน",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "วัดป่าอดุลยาราม",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
       "source": "Google Trends TH"
     }
   ],
