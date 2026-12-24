@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 13:51 น.",
-  "updated_iso": "2026-12-23T13:51:08.077949+07:00",
+  "updated_at": "2026-12-24 13:59 น.",
+  "updated_iso": "2026-12-24T13:59:16.884687+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "จินเจียหยู",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "warriors vs mavericks",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "singapore",
+      "keyword": "clippers vs warriors",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "christmas",
+      "keyword": "เตอร์กิช คัพ",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "usabet",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "christmas 2026",
+      "keyword": "เลเกอส์ พบ นักเก็ตส์",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "กรมที่ดิน",
+      "keyword": "กพ",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "การพยากรณ์อากาศ",
+      "keyword": "เพลงคริสต์มาส",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "คลับอเมริกา",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "พัชราภา ไชยเชื้อ",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "share2trade",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "กันจอมพลัง",
       "approx_traffic": 5000,
       "traffic_label": "5000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "clint eastwood",
-      "approx_traffic": 5000,
-      "traffic_label": "5000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "scoot",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "thailand",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
       "source": "Google Trends TH"
     }
   ],
