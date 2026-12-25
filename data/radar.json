@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24 13:59 น.",
-  "updated_iso": "2026-12-24T13:59:16.884687+07:00",
+  "updated_at": "2026-12-25 14:19 น.",
+  "updated_iso": "2026-12-25T14:19:57.491744+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "clippers vs warriors",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "เตอร์กิช คัพ",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "usabet",
+      "keyword": "คริสต์มาส merry christmas",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เลเกอส์ พบ นักเก็ตส์",
+      "keyword": "พระราชนิเวศน์มฤคทายวัน",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "เดอะมอลล์ โคราช",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "กรมสอบสวนคดีพิเศษ",
+      "approx_traffic": 1000,
+      "traffic_label": "1000+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ศาลรัฐธรรมนูญ",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "กพ",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "ไผ่พาทิศ",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เพลงคริสต์มาส",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "คลับอเมริกา",
+      "keyword": "ธนาคาร",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "พัชราภา ไชยเชื้อ",
+      "keyword": "ศาล",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "santa",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "share2trade",
+      "keyword": "ราคาทองครึ่งสลึงวันนี้",
       "approx_traffic": 100,
       "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "กันจอมพลัง",
-      "approx_traffic": 5000,
-      "traffic_label": "5000+",
       "source": "Google Trends TH"
     }
   ],
