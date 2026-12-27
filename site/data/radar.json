@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-26 13:56 น.",
-  "updated_iso": "2026-12-26T13:56:23.874349+07:00",
+  "updated_at": "2026-12-27 13:48 น.",
+  "updated_iso": "2026-12-27T13:48:02.387452+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "cuba",
+      "keyword": "аэрофлот",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ภาษีคนโสด",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "gmmtv",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "เปรมชัยกรรณสูต",
-      "approx_traffic": 500,
-      "traffic_label": "500+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ความหนาวเย็น",
-      "approx_traffic": 2000,
-      "traffic_label": "2000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ทหาร",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "วอร์ริเออส์ พบ นักเก็ตส์",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ข่าว อุ๊ ง อิ๊ ง เพชร บ้านแพง",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "seahawks vs rams",
+      "keyword": "เดชานุตาลัยประวัติ",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "คริสต์มาส merry christmas",
+      "keyword": "amazon",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "väder",
+      "keyword": "australia vs new zealand",
       "approx_traffic": 100,
       "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "รถไฟไทย",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ทางด่วนฟรีวันไหน",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "bangkok weather",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "artificial intelligence",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "погода",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
       "source": "Google Trends TH"
     }
   ],
