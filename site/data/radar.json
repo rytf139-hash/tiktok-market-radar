@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27 13:48 น.",
-  "updated_iso": "2026-12-27T13:48:02.387452+07:00",
+  "updated_at": "2026-12-28 14:40 น.",
+  "updated_iso": "2026-12-28T14:40:21.589233+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "аэрофлот",
+      "keyword": "cuba",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ภาษีคนโสด",
+      "keyword": "เงินตรา",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เดชานุตาลัยประวัติ",
+      "keyword": "ราคาทองครึ่งสลึงวันนี้",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "amazon",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "australia vs new zealand",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "รถไฟไทย",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ทางด่วนฟรีวันไหน",
+      "keyword": "태국",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "bangkok weather",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "artificial intelligence",
+      "keyword": "warriors vs timberwolves",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "погода",
+      "keyword": "เซเว่น อีเลฟเว่น",
       "approx_traffic": 200,
       "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "thaipost",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "เลเกอส์ พบ กริซลีส์",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "happy new year",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "วันหยุดปีใหม่",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     }
   ],
