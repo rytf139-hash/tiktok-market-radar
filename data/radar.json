@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-30 14:34 น.",
-  "updated_iso": "2026-12-30T14:34:40.521801+07:00",
+  "updated_at": "2026-12-31 14:39 น.",
+  "updated_iso": "2026-12-31T14:39:00.611829+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "โยภิญโญ",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ผลสลากออมสิน",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "emirates",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "บัตรสวัสดิการแห่งรัฐ",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "แม่น้ำหนึ่ง",
+      "keyword": "กระทรวงมหาดไทย",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ลดหย่อนภาษี 2569",
+      "keyword": "พลอยลดา",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เลเกอส์ พบ รอกเก็ตส์",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
+      "keyword": "คําอวยพรปี 2570",
+      "approx_traffic": 2000,
+      "traffic_label": "2000+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "kailum graves",
+      "keyword": "warriors vs rockets",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "เซ็นทรัลเวิลด์",
       "approx_traffic": 200,
       "traffic_label": "200+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "aqi",
+      "keyword": "跨年夜",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ผลมวยบัวขาวบัญชาเมฆ",
-      "approx_traffic": 1000,
-      "traffic_label": "1000+",
+      "keyword": "donald trump",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "новый год",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "大晦日",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "วันนี้ทางด่วนฟรีไหม",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
       "source": "Google Trends TH"
     }
   ],
