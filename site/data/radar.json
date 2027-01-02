@@ -1,6 +1,6 @@
 {
-  "updated_at": "2027-01-01 14:50 น.",
-  "updated_iso": "2027-01-01T14:50:08.523211+07:00",
+  "updated_at": "2027-01-02 14:26 น.",
+  "updated_iso": "2027-01-02T14:26:48.934298+07:00",
   "market": "TikTok Shop ประเทศไทย",
   "products": [
     {
@@ -441,63 +441,63 @@
   ],
   "trends": [
     {
-      "keyword": "alex ferguson",
+      "keyword": "avengers doomsday",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "รถถัง จิตรเมืองนนท์",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "new york time",
+      "keyword": "flughafen dubai",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "ปตท",
+      "keyword": "กระทรวงมหาดไทย",
+      "approx_traffic": 100,
+      "traffic_label": "100+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "หวยออมสินออกอะไร",
       "approx_traffic": 1000,
       "traffic_label": "1000+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "หวยออกวันไหนปีใหม่",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ภาษี",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "neujahr",
+      "keyword": "emirates",
       "approx_traffic": 500,
       "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "เพลิแกนส์ พบ เลเกอส์",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
-      "source": "Google Trends TH"
-    },
-    {
-      "keyword": "ศศิภาพร จันทวิสูตร",
+      "keyword": "รอกเก็ตส์ พบ แมฟเวอริกส์",
       "approx_traffic": 100,
       "traffic_label": "100+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "hm revenue & customs",
-      "approx_traffic": 200,
-      "traffic_label": "200+",
+      "keyword": "เวลลิงตัน ฟีนิกซ์ พบ นิวคาสเซิ่ล เจตส์",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
       "source": "Google Trends TH"
     },
     {
-      "keyword": "วันทองไร้ใจ",
-      "approx_traffic": 100,
-      "traffic_label": "100+",
+      "keyword": "dubai",
+      "approx_traffic": 500,
+      "traffic_label": "500+",
+      "source": "Google Trends TH"
+    },
+    {
+      "keyword": "ดูดวงรายวัน",
+      "approx_traffic": 200,
+      "traffic_label": "200+",
       "source": "Google Trends TH"
     }
   ],
